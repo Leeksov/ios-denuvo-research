@@ -1,0 +1,167 @@
+posix_memalign(out=0x7ffffedf8, align=128, size=0x46fb0) -> p=0x900000180
+posix_memalign(out=0x9000011d0, align=4096, size=0x14000) -> p=0x900048000
+sysctl(mib=[1, 14, 1, 1234], oldp=0x9000451c8, oldlenp=0x900001930)
+malloc(5) -> 0x90005c100
+std::string::__init(this=0x9000081d0, p=0x90005c100, n=4) -> b'/tmp'
+access('/tmp', mode=4) -> -1
+access('/tmp', mode=2) -> -1
+access('/tmp', mode=1) -> -1
+malloc(13) -> 0x90005c110
+std::string::__init(this=0x9000081d0, p=0x90005c110, n=12) -> b'/usr/libexec'
+access('/usr/libexec', mode=4) -> -1
+access('/usr/libexec', mode=2) -> -1
+access('/usr/libexec', mode=1) -> -1
+malloc(14) -> 0x90005c120
+std::string::__init(this=0x9000081d0, p=0x90005c120, n=13) -> b'/Applications'
+access('/Applications', mode=4) -> -1
+access('/Applications', mode=2) -> -1
+access('/Applications', mode=1) -> -1
+malloc(19) -> 0x90005c130
+std::string::__init(this=0x9000081d0, p=0x90005c130, n=18) -> b'/Library/Wallpaper'
+access('/Library/Wallpaper', mode=4) -> -1
+access('/Library/Wallpaper', mode=2) -> -1
+access('/Library/Wallpaper', mode=1) -> -1
+malloc(28) -> 0x90005c150
+std::string::__init(this=0x9000081d0, p=0x90005c150, n=27) -> b'/var/jb/.installed_dopamine'
+access('/var/jb/.installed_dopamine', mode=4) -> -1
+access('/var/jb/.installed_dopamine', mode=2) -> -1
+access('/var/jb/.installed_dopamine', mode=1) -> -1
+malloc(23) -> 0x90005c190
+std::string::__init(this=0x9000081d0, p=0x90005c190, n=22) -> b'/usr/sbin/frida-server'
+access('/usr/sbin/frida-server', mode=4) -> -1
+access('/usr/sbin/frida-server', mode=2) -> -1
+access('/usr/sbin/frida-server', mode=1) -> -1
+malloc(52) -> 0x90005c1b0
+std::string::__init(this=0x9000081d0, p=0x90005c1b0, n=51) -> b'/var/jb/Library/LaunchDaemons/re.frida.server.plist'
+access('/var/jb/Library/LaunchDaemons/re.frida.server.plist', mode=4) -> -1
+access('/var/jb/Library/LaunchDaemons/re.frida.server.plist', mode=2) -> -1
+access('/var/jb/Library/LaunchDaemons/re.frida.server.plist', mode=1) -> -1
+std::string::__init(this=0x9000085d0, p=0x12ce52b, n=1) -> b'1'
+std::string::__init(this=0x9000085b8, p=0x12ce52d, n=6) -> b'1.10.3'
+std::string::__init(this=0x9000091c0, p=0x12ce56d, n=12) -> b'/dev/urandom'
+malloc(17) -> 0x90005c230
+std::string::__init(this=0x900008798, p=0x90005c230, n=16) -> b'0123456789abcdef'
+malloc(37) -> 0x90005c350
+std::string::__init(this=0x900008520, p=0x90005c350, n=36) -> b'6d754390-b28f-4988-a13f-154acd92f2d7'
+malloc(17) -> 0x90005c420
+std::string::__init(this=0x90000b490, p=0x90005c420, n=16) -> b'dummyBlock000000'
+std::string::__init(this=0x90000b6f0, p=0x12ce56d, n=12) -> b'/dev/urandom'
+std::string::__init(this=0x90000a9e0, p=0x12ce534, n=3) -> b'0\xc3\x05'
+malloc(37) -> 0x90005c4c0
+std::string::__init(this=0x90000a9c8, p=0x90005c4c0, n=36) -> b'6d754390-b28f-4988-a13f-154acd92f2d7'
+malloc(40) -> 0x90005c5b0
+std::string::__init(this=0x90000d120, p=0x90005c5b0, n=39) -> b'https://telemetry.codefusion.technology'
+malloc(14) -> 0x90005c610
+std::string::__init(this=0x90000d108, p=0x90005c610, n=13) -> b'/telemetry/v4'
+malloc(11) -> 0x90005c640
+std::string::__init(this=0x90000d0e8, p=0x90005c640, n=10) -> b'text/plain'
+malloc(13) -> 0x90005c650
+std::string::__init(this=0x90000d0d0, p=0x90005c650, n=12) -> b'Content-Type'
+malloc(7) -> 0x90005c660
+std::string::__init(this=0x90000d0b8, p=0x90005c660, n=6) -> b'Accept'
+malloc(16) -> 0x90005c6c0
+malloc(16) -> 0x90005c6e0
+  (default) _pipe(X0=0x90005dd00, X1=0x0, X2=0x11a74a0)
+  (default) _fcntl(X0=0x0, X1=0x3, X2=0x11a74a0)
+  (default) _fcntl(X0=0x0, X1=0x4, X2=0x11a74a0)
+  (default) _fcntl(X0=0x0, X1=0x3, X2=0x11a74a0)
+  (default) _fcntl(X0=0x0, X1=0x4, X2=0x11a74a0)
+  (default) _select(X0=0x1, X1=0x7ffffe630, X2=0x7ffffe5b0)
+signal(13, handler=0x1)
+malloc(16385) -> 0x90005f4c0
+  (default) _strcspn(X0=0x90005db40, X1=0x12cf36a, X2=0x208)
+  (default) _fwrite(X0=0x12cf793, X1=0x2, X2=0x1)
+  (default) _fwrite(X0=0x7ffffe2c6, X1=0x30, X2=0x1)
+  (default) _fwrite(X0=0x12cf793, X1=0x2, X2=0x1)
+  (default) _fwrite(X0=0x7ffffdc66, X1=0x13, X2=0x1)
+signal(13, handler=0x0)
+malloc(5) -> 0x900063a70
+std::string::__init(this=0x90000ebd8, p=0x900063a70, n=4) -> b'/tmp'
+access('/tmp', mode=4) -> -1
+malloc(26) -> 0x900063a80
+std::string::__init(this=0x90000ebc0, p=0x900063a80, n=25) -> b'/usr/lib/systemhook.dylib'
+access('/usr/lib/systemhook.dylib', mode=4) -> -1
+  (default) _socket(X0=0x2, X1=0x1, X2=0x0)
+malloc(10) -> 0x900063ac0
+std::string::__init(this=0x90000efe8, p=0x900063ac0, n=9) -> b'127.0.0.1'
+  (default) _inet_pton(X0=0x2, X1=0x90000efe8, X2=0x900045ea4)
+  (default) _socket(X0=0x2, X1=0x1, X2=0x0)
+malloc(10) -> 0x900063ad0
+std::string::__init(this=0x90000ec88, p=0x900063ad0, n=9) -> b'127.0.0.1'
+  (default) _inet_pton(X0=0x2, X1=0x90000ec88, X2=0x900045e94)
+malloc(14) -> 0x900063ae0
+std::string::__init(this=0x900015a20, p=0x900063ae0, n=13) -> b'sslkillswitch'
+malloc(12) -> 0x900063b10
+std::string::__init(this=0x900015a20, p=0x900063b10, n=11) -> b'tweakinject'
+malloc(6) -> 0x900063b50
+std::string::__init(this=0x900015a20, p=0x900063b50, n=5) -> b'cydia'
+malloc(8) -> 0x900063bc0
+std::string::__init(this=0x900015a20, p=0x900063bc0, n=7) -> b'cynject'
+malloc(18) -> 0x900063bd0
+std::string::__init(this=0x900015a20, p=0x900063bd0, n=17) -> b'customwidgeticons'
+malloc(17) -> 0x900063cb0
+std::string::__init(this=0x900015a20, p=0x900063cb0, n=16) -> b'preferenceloader'
+malloc(16) -> 0x900063cd0
+std::string::__init(this=0x900015a20, p=0x900063cd0, n=15) -> b'rocketbootstrap'
+malloc(10) -> 0x900063ce0
+std::string::__init(this=0x900015a20, p=0x900063ce0, n=9) -> b'weeloader'
+malloc(10) -> 0x900063cf0
+std::string::__init(this=0x900015a20, p=0x900063cf0, n=9) -> b'libhooker'
+malloc(8) -> 0x900063e80
+std::string::__init(this=0x900015a20, p=0x900063e80, n=7) -> b'abypass'
+malloc(6) -> 0x900063e90
+std::string::__init(this=0x900015a20, p=0x900063e90, n=5) -> b'flyjb'
+malloc(11) -> 0x900063ea0
+std::string::__init(this=0x900015a20, p=0x900063ea0, n=10) -> b'substitute'
+malloc(7) -> 0x900063eb0
+std::string::__init(this=0x900015a20, p=0x900063eb0, n=6) -> b'cephei'
+malloc(8) -> 0x900063ec0
+std::string::__init(this=0x900015a20, p=0x900063ec0, n=7) -> b'electra'
+malloc(26) -> 0x900063ed0
+std::string::__init(this=0x900015a20, p=0x900063ed0, n=25) -> b'appsyncunified-frontboard'
+malloc(7) -> 0x900063f10
+std::string::__init(this=0x900015a20, p=0x900063f10, n=6) -> b'shadow'
+malloc(6) -> 0x900063f20
+std::string::__init(this=0x900015a20, p=0x900063f20, n=5) -> b'frida'
+malloc(11) -> 0x900064230
+std::string::__init(this=0x900015a20, p=0x900064230, n=10) -> b'libcycript'
+malloc(12) -> 0x900064240
+std::string::__init(this=0x900015a20, p=0x900064240, n=11) -> b'zzzzliberty'
+malloc(16) -> 0x900064250
+std::string::__init(this=0x900015a20, p=0x900064250, n=15) -> b'libsparkapplist'
+malloc(10) -> 0x900064260
+std::string::__init(this=0x900015a20, p=0x900064260, n=9) -> b'substrate'
+malloc(12) -> 0x900064270
+std::string::__init(this=0x900015a20, p=0x900064270, n=11) -> b'unsub.dylib'
+malloc(8) -> 0x900064280
+std::string::__init(this=0x900015a20, p=0x900064280, n=7) -> b'ellekit'
+malloc(11) -> 0x900064290
+std::string::__init(this=0x900015a20, p=0x900064290, n=10) -> b'systemhook'
+task_info(target=0x303, flavor=17, info=0x900015a08)
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='sslkillswitch')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='tweakinject')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='cydia')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='cynject')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='customwidgeticons')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='preferenceloader')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='rocketbootstrap')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='weeloader')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='libhooker')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='abypass')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='flyjb')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='substitute')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='cephei')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='electra')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='>\x06')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='shadow')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='frida')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='libcycript')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='zzzzliberty')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='libsparkapplist')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='substrate')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='unsub.dylib')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='ellekit')
+strcasestr('/var/containers/Bundle/Application/00000000-0000-0000-0000-000000000000/myapp.app/Frameworks/bqmhouj.framework/bqmhouj', needle='systemhook')
+malloc(22) -> 0x9000642c0
+std::string::__init(this=0x900015970, p=0x9000642c0, n=21) -> b'DYLD_INSERT_LIBRARIES'
+getenv('DYLD_INSERT_LIBRARIES') -> NULL

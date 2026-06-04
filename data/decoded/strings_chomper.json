@@ -1,0 +1,390 @@
+{
+  "stat": [],
+  "access": [
+    {
+      "path": "/tmp",
+      "mode": 4
+    },
+    {
+      "path": "/tmp",
+      "mode": 2
+    },
+    {
+      "path": "/tmp",
+      "mode": 1
+    },
+    {
+      "path": "/usr/libexec",
+      "mode": 4
+    },
+    {
+      "path": "/usr/libexec",
+      "mode": 2
+    },
+    {
+      "path": "/usr/libexec",
+      "mode": 1
+    },
+    {
+      "path": "/Applications",
+      "mode": 4
+    },
+    {
+      "path": "/Applications",
+      "mode": 2
+    },
+    {
+      "path": "/Applications",
+      "mode": 1
+    },
+    {
+      "path": "/Library/Wallpaper",
+      "mode": 4
+    },
+    {
+      "path": "/Library/Wallpaper",
+      "mode": 2
+    },
+    {
+      "path": "/Library/Wallpaper",
+      "mode": 1
+    },
+    {
+      "path": "/var/jb/.installed_dopamine",
+      "mode": 4
+    },
+    {
+      "path": "/var/jb/.installed_dopamine",
+      "mode": 2
+    },
+    {
+      "path": "/var/jb/.installed_dopamine",
+      "mode": 1
+    },
+    {
+      "path": "/usr/sbin/frida-server",
+      "mode": 4
+    },
+    {
+      "path": "/usr/sbin/frida-server",
+      "mode": 2
+    },
+    {
+      "path": "/usr/sbin/frida-server",
+      "mode": 1
+    },
+    {
+      "path": "/var/jb/Library/LaunchDaemons/re.frida.server.plist",
+      "mode": 4
+    },
+    {
+      "path": "/var/jb/Library/LaunchDaemons/re.frida.server.plist",
+      "mode": 2
+    },
+    {
+      "path": "/var/jb/Library/LaunchDaemons/re.frida.server.plist",
+      "mode": 1
+    },
+    {
+      "path": "/tmp",
+      "mode": 4
+    },
+    {
+      "path": "/usr/lib/systemhook.dylib",
+      "mode": 4
+    }
+  ],
+  "fopen": [],
+  "open": [
+    {
+      "path": "/dev/urandom",
+      "flags": 0
+    },
+    {
+      "path": "/dev/urandom",
+      "flags": 0
+    },
+    {
+      "path": "/dev/urandom",
+      "flags": 0
+    },
+    {
+      "path": "/dev/urandom",
+      "flags": 0
+    }
+  ],
+  "dlopen": [],
+  "dlsym": [],
+  "strcasestr": [
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "sslkillswitch"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "tweakinject"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "cydia"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "cynject"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "customwidgeticons"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "preferenceloader"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "rocketbootstrap"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "weeloader"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "libhooker"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "abypass"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "flyjb"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "substitute"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "cephei"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "electra"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "appsyncunified-frontboard"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "shadow"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "frida"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "libcycript"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "zzzzliberty"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "libsparkapplist"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "substrate"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "unsub.dylib"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "ellekit"
+    },
+    {
+      "haystack": "/var/containers/Bundle/Application/00000000/myapp.app/myapp",
+      "needle": "systemhook"
+    }
+  ],
+  "strstr": [
+    {
+      "haystack": "",
+      "needle": "DYLD_INSERT_LIBRARIES"
+    }
+  ],
+  "getenv": [
+    {
+      "name": "DYLD_INSERT_LIBRARIES"
+    },
+    {
+      "name": "no_proxy"
+    },
+    {
+      "name": "NO_PROXY"
+    },
+    {
+      "name": "https_proxy"
+    },
+    {
+      "name": "HTTPS_PROXY"
+    },
+    {
+      "name": "all_proxy"
+    },
+    {
+      "name": "ALL_PROXY"
+    }
+  ],
+  "sysctl": [
+    {
+      "mib": [
+        1,
+        14,
+        1,
+        1060
+      ]
+    }
+  ],
+  "task_info": [
+    {
+      "flavor": 17
+    }
+  ],
+  "dyld_image_count": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "dyld_get_image_name": [
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    },
+    {
+      "idx": 0,
+      "path": "/var/containers/Bundle/Application/00000000/myapp.app/myapp"
+    }
+  ],
+  "signal": [
+    {
+      "sig": 13,
+      "handler": 1
+    }
+  ]
+}

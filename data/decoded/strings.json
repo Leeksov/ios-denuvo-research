@@ -1,0 +1,212 @@
+{
+  "sysctl": [
+    {
+      "arg": "KERN_PROC_PID_query",
+      "extra": null
+    }
+  ],
+  "access": [
+    {
+      "arg": "/tmp",
+      "extra": 4
+    },
+    {
+      "arg": "/tmp",
+      "extra": 2
+    },
+    {
+      "arg": "/tmp",
+      "extra": 1
+    },
+    {
+      "arg": "/usr/libexec",
+      "extra": 4
+    },
+    {
+      "arg": "/usr/libexec",
+      "extra": 2
+    },
+    {
+      "arg": "/usr/libexec",
+      "extra": 1
+    },
+    {
+      "arg": "/Applications",
+      "extra": 4
+    },
+    {
+      "arg": "/Applications",
+      "extra": 2
+    },
+    {
+      "arg": "/Applications",
+      "extra": 1
+    },
+    {
+      "arg": "/Library/Wallpaper",
+      "extra": 4
+    },
+    {
+      "arg": "/Library/Wallpaper",
+      "extra": 2
+    },
+    {
+      "arg": "/Library/Wallpaper",
+      "extra": 1
+    },
+    {
+      "arg": "/var/jb/.installed_dopamine",
+      "extra": 4
+    },
+    {
+      "arg": "/var/jb/.installed_dopamine",
+      "extra": 2
+    },
+    {
+      "arg": "/var/jb/.installed_dopamine",
+      "extra": 1
+    },
+    {
+      "arg": "/usr/sbin/frida-server",
+      "extra": 4
+    },
+    {
+      "arg": "/usr/sbin/frida-server",
+      "extra": 2
+    },
+    {
+      "arg": "/usr/sbin/frida-server",
+      "extra": 1
+    },
+    {
+      "arg": "/var/jb/Library/LaunchDaemons/re.frida.server.plist",
+      "extra": 4
+    },
+    {
+      "arg": "/var/jb/Library/LaunchDaemons/re.frida.server.plist",
+      "extra": 2
+    },
+    {
+      "arg": "/var/jb/Library/LaunchDaemons/re.frida.server.plist",
+      "extra": 1
+    },
+    {
+      "arg": "/tmp",
+      "extra": 4
+    },
+    {
+      "arg": "/usr/lib/systemhook.dylib",
+      "extra": 4
+    }
+  ],
+  "task_info": [
+    {
+      "arg": "flavor=17",
+      "extra": null
+    }
+  ],
+  "strcasestr": [
+    {
+      "arg": "sslkillswitch",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "tweakinject",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "cydia",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "cynject",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "customwidgeticons",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "preferenceloader",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "rocketbootstrap",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "weeloader",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "libhooker",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "abypass",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "flyjb",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "substitute",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "cephei",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "electra",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": ">\u0006",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "shadow",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "frida",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "libcycript",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "zzzzliberty",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "libsparkapplist",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "substrate",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "unsub.dylib",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "ellekit",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    },
+    {
+      "arg": "systemhook",
+      "extra": "/var/containers/Bundle/Application/00000000-0000-0000-0000-00000"
+    }
+  ],
+  "getenv": [
+    {
+      "arg": "DYLD_INSERT_LIBRARIES",
+      "extra": null
+    }
+  ]
+}
